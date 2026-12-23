@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600">
+<title>02   /   Seating, power and local control</title>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#147769"/></marker></defs>
+<rect width="1040" height="600" fill="#f5f6f2"/>
+<g font-family="Arial,sans-serif" fill="#153449"><text x="34" y="53" font-size="29" font-weight="bold">02   /   Seating, power and local control</text>
+<rect x="32" y="90" width="270" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="46" y="121" font-size="19" font-weight="bold">Harmony → Pi → LAN</text><text x="46" y="149" font-size="16">Watch Movie activity</text>
+<rect x="330" y="90" width="320" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="344" y="121" font-size="19" font-weight="bold">HS300 • Theater Scents</text><text x="344" y="149" font-size="16">Six switched AC outlets</text>
+<rect x="680" y="90" width="325" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="694" y="121" font-size="19" font-weight="bold">BroadLink RM4 Pro</text><text x="694" y="149" font-size="16">433 MHz stars   •   IR strip</text>
+<text x="32" y="210" font-size="16" fill="#12665c">FRONT   /   SCREEN</text>
+<rect x="32" y="231" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="46" y="262" font-size="19" font-weight="bold">Seat 1</text><text x="46" y="290" font-size="16">Row 1</text>
+<rect x="172" y="231" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="186" y="262" font-size="19" font-weight="bold">Seat 2</text><text x="186" y="290" font-size="16">Row 1</text>
+<rect x="312" y="231" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="326" y="262" font-size="19" font-weight="bold">Seat 3</text><text x="326" y="290" font-size="16">Row 1</text>
+<rect x="452" y="231" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="466" y="262" font-size="19" font-weight="bold">Seat 4</text><text x="466" y="290" font-size="16">Row 1</text>
+<text x="40" y="336" font-size="16" fill="#12665c">Fan 1 behind row 1    •    mist branch B, 7 ft</text>
+<rect x="32" y="406" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="46" y="437" font-size="19" font-weight="bold">Seat 5</text><text x="46" y="465" font-size="16">Row 2</text>
+<rect x="172" y="406" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="186" y="437" font-size="19" font-weight="bold">Seat 6</text><text x="186" y="465" font-size="16">Row 2</text>
+<rect x="312" y="406" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="326" y="437" font-size="19" font-weight="bold">Seat 7</text><text x="326" y="465" font-size="16">Row 2</text>
+<rect x="452" y="406" width="120" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="466" y="437" font-size="19" font-weight="bold">Seat 8</text><text x="466" y="465" font-size="16">Row 2</text>
+<text x="40" y="511" font-size="16" fill="#12665c">Fan 2 behind row 2    •    mist branch A, 3 ft</text>
+<text x="210" y="380" font-size="16" fill="#12665c">5 ft clear gap</text>
+<rect x="680" y="230" width="325" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="694" y="261" font-size="19" font-weight="bold">Plug A • Theater Wind</text><text x="694" y="289" font-size="16">Two mechanical fans</text>
+<rect x="680" y="404" width="325" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="694" y="435" font-size="19" font-weight="bold">Plug B • Theater Fog</text><text x="694" y="463" font-size="16">Fogger on tray beside row 2</text>
+<path d="M680 450H612V330H456" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M612 450V505H456" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="33" y="567" font-size="16" fill="#12665c">Schematic only. Route tubing around aisles. Keep power hardware elevated, dry and away from mist.</text>
+</g></svg>

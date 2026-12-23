@@ -1,0 +1,22 @@
+[Unit]
+Description=Local home theater audio effects
+After=network-online.target sound.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=theater
+SupplementaryGroups=audio
+WorkingDirectory=/opt/theater-4dx
+ExecStart=/opt/theater-4dx/.venv/bin/python -u /opt/theater-4dx/main.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=theater
+EnvironmentFile=-/etc/theater/credentials
+TimeoutStopSec=45
+
+[Install]
+WantedBy=multi-user.target

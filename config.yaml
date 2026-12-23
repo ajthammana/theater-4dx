@@ -1,0 +1,48 @@
+# Preview logs events without sending Kasa or BroadLink commands.
+live: false
+harmony: ""
+activity: Watch Movie
+lighting: false
+broadlink: ""
+input: USB
+channels: 1
+silence_rms: 0.003
+ips:
+  strip: ""
+  wind: ""
+  fog: ""
+strip: Theater Scents
+wind: Theater Wind
+fog: Theater Fog
+scents: {Coffee: coffee, Alcohol: alcohol, Gunfire: gunfire, Bombs: bombs, Rain: rain, Forest: forest}
+rules:
+  storm:
+    labels: [Rain, Thunderstorm]
+    threshold: 0.35
+    cooldown: 30
+    pulses: {rain: 5, wind: 8, fog: 4}
+  explosion:
+    labels: [Explosion, Fire]
+    threshold: 0.40
+    cooldown: 25
+    pulses: {bombs: 5, wind: 6, fog: 4}
+  gunfire:
+    labels: ["Gunshot, gunfire"]
+    threshold: 0.35
+    cooldown: 20
+    pulses: {gunfire: 4}
+  forest:
+    labels: [Wind, Bird]
+    threshold: 0.45
+    cooldown: 45
+    pulses: {forest: 5, wind: 8}
+  alcohol:
+    labels: [Pour, "Chink, clink", Glass]
+    threshold: 0.45
+    cooldown: 45
+    pulses: {alcohol: 4}
+  coffee:
+    labels: ["Dishes, pots, and pans"]
+    threshold: 0.45
+    cooldown: 45
+    pulses: {coffee: 4}

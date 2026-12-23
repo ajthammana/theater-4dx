@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+sounddevice>=0.5,<1
+python-kasa>=0.10,<1
+ai-edge-litert>=2,<3
+aioharmony>=1.0.11,<2
+broadlink>=0.19,<1
+PyYAML>=6,<7

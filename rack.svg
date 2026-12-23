@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600">
+<title>01   /   AV rack and local audio capture</title>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#147769"/></marker></defs>
+<rect width="1040" height="600" fill="#f5f6f2"/>
+<g font-family="Arial,sans-serif" fill="#153449"><text x="34" y="53" font-size="29" font-weight="bold">01   /   AV rack and local audio capture</text>
+<rect x="35" y="110" width="185" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="49" y="141" font-size="19" font-weight="bold">Fire TV Stick</text><text x="49" y="169" font-size="16">Dolby Digital 5.1</text>
+<path d="M220 150H340" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="250" y="137" font-size="16" fill="#12665c">HDMI</text>
+<rect x="340" y="110" width="300" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="354" y="141" font-size="19" font-weight="bold">OREI HDA-915</text><text x="354" y="169" font-size="16">HDMI IN   •   Bitstream   •   ARC off</text>
+<path d="M640 150H785" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="662" y="137" font-size="16" fill="#12665c">HDMI OUT</text>
+<rect x="785" y="110" width="220" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="799" y="141" font-size="19" font-weight="bold">Pioneer VSX-90</text><text x="799" y="169" font-size="16">Original HDMI input</text>
+<path d="M895 189V290" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="769" y="238" font-size="16" fill="#12665c">SUB 1 RCA</text>
+<rect x="785" y="290" width="220" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="799" y="321" font-size="19" font-weight="bold">ButtKicker amp</text><text x="799" y="349" font-size="16">Existing seat wiring</text>
+<path d="M490 189V290" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="504" y="235" font-size="16" fill="#12665c">RCA L/R to 3.5 mm TRS</text>
+<rect x="340" y="290" width="300" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="354" y="321" font-size="19" font-weight="bold">Cubilux stereo line input</text><text x="354" y="349" font-size="16">Dedicated USB-A capture adapter</text>
+<path d="M490 369V457" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<text x="508" y="417" font-size="16" fill="#12665c">USB-A</text>
+<rect x="340" y="457" width="300" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="354" y="488" font-size="19" font-weight="bold">Raspberry Pi 3</text><text x="354" y="516" font-size="16">16 kHz mono   •   local YAMNet</text>
+<path d="M640 495H785" fill="none" stroke="#147769" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="785" y="457" width="220" height="79" rx="10" fill="white" stroke="#9cb8bb"/><text x="799" y="488" font-size="19" font-weight="bold">Home network</text><text x="799" y="516" font-size="16">Harmony + effects</text>
+<text x="35" y="245" font-size="16" fill="#12665c">Use the supplied OREI power adapter.</text>
+<text x="35" y="569" font-size="16" fill="#12665c">Existing projector, speakers, curtains, door control and bass wiring stay in place.</text>
+</g></svg>
